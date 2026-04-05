@@ -1,0 +1,20 @@
+body{margin: 0;
+font-family: Arial, Helvetica, sans-serif;
+}
+.logo-box { 
+    background-color: black;
+    color: white;
+    padding: 8px;
+    border-radius: 6px;
+}
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 20px;
+}
+.navbar {
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid #ccc;
+}
